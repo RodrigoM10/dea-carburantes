@@ -6,6 +6,5 @@ Se estudia cómo llega la transición energética a las estaciones de servicio d
 
 ### Idioma
 - El código está en inglés: funciones, variables, módulos, tests, commits y ramas, y también las columnas y los modelos a partir de staging.
-
 - Los términos del dominio sin una traducción estándar conservan su nombre original y se explican en este README.
-- La documentación está en español.
+- Docstrings, comentarios y documentación en español.
